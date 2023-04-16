@@ -1,11 +1,14 @@
 # pixelfoo-viewer
 
+[<img alt="codeberg" src="https://img.shields.io/badge/codeberg-poc/pixelfoo-viewer?style=for-the-badge&labelColor=555555&logo=codeberg" height="20">](https://github.com/starblue/lowdim)
+[![Crate](https://img.shields.io/crates/v/pixelfoo-viewer.svg)](https://crates.io/crates/pixelfoo-viewer)
+
 > A viewer for pixelfoo frame streams.
 
 ## Background
 
 At Chaospott in Essen we have a large 80x40 array of Neopixel LEDs
-in the ceiling our main room.
+in the ceiling of our main room.
 A server can run various apps to generate animations on the LED array.
 
 ## Apps
