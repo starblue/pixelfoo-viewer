@@ -1,6 +1,6 @@
 [package]
 name = "pixelfoo-viewer"
-version = "0.1.1-alpha.0"
+version = "0.1.1"
 authors = ["Juergen Stuber <juergen@jstuber.net>"]
 description = "Viewer for pixelfoo frame streams."
 homepage = "https://codeberg.org/poc/pixelfoo-viewer.git"
