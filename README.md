@@ -1,6 +1,6 @@
 # pixelfoo-viewer
 
-[<img alt="codeberg" src="https://img.shields.io/badge/codeberg-poc/pixelfoo-viewer?style=for-the-badge&labelColor=555555&logo=codeberg" height="20">](https://github.com/starblue/lowdim)
+[<img alt="codeberg" src="https://img.shields.io/badge/codeberg-poc/pixelfoo-viewer?style=for-the-badge&labelColor=555555&logo=codeberg" height="20">](https://codeberg.org/poc/pixelfoo-viewer)
 [![Crate](https://img.shields.io/crates/v/pixelfoo-viewer.svg)](https://crates.io/crates/pixelfoo-viewer)
 
 > A viewer for pixelfoo frame streams.
